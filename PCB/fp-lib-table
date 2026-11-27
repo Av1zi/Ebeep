@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Ebeep")(type "KiCad")(uri "${KIPRJMOD}/Ebeep.pretty")(options "")(descr "Ebeep PCB footprints"))
+)
