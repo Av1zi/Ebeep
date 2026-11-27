@@ -1,0 +1,15 @@
+ERC report (2026-11-27T16:19:43, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[lib_symbol_issues]: The symbol library 'Seeed_Studio_XIAO_Series' was not found at 'D:/Downloads/XIAO_Series_SCH_Symbols/Seeed_Studio_XIAO_Series.kicad_sym'
+    ; warning
+    @(91.44 mm, 107.95 mm): Symbol ESP32 [XIAO-ESP32-C6-SMD]
+
+ ** ERC messages: 1  Errors 0  Warnings 1
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

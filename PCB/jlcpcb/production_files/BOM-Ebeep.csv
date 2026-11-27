@@ -1,0 +1,7 @@
+Comment,Designator,Footprint,LCSC,Quantity
+100nF,C1,C_Disc_D3.0mm_W1.6mm_P2.50mm,,1
+200K,R1,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,1
+"WeAct 2.9"" ePaper",Epaper,Molex_PicoBlade_53048-0810_1x08_P1.25mm_Horizontal,,1
+Conn_01x02,JST-PH-2pin1,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,,1
+100nF,C2,C_Disc_D3.0mm_W1.6mm_P2.50mm,,1
+200K,R2,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,,1

@@ -1,0 +1,7 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+C1,100nF,C_Disc_D3.0mm_W1.6mm_P2.50mm,79.0,-52.0,90.0,top
+C2,100nF,C_Disc_D3.0mm_W1.6mm_P2.50mm,64.5,-39.5,-90.0,top
+Epaper,"WeAct 2.9"" ePaper",Molex_PicoBlade_53048-0810_1x08_P1.25mm_Horizontal,112.0,-49.0,90.0,top
+JST-PH-2pin1,Conn_01x02,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,110.875,-61.5,270.0,top
+R1,200K,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,84.0,-56.5,0.0,top
+R2,200K,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,84.0,-47.5,0.0,top
