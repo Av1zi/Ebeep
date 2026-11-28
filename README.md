@@ -82,7 +82,7 @@ A custom PCB has been fully designed and routed in KiCad to replace the hand-wir
 > [!WARNING]
 > The PCB has not been fitted or tested against the case files in this repo. If you order it, expect to redesign the case (or at least the mounting points) to fit. It is **not** a drop-in replacement yet.
 
-<img width="800" height="646" alt="PCB layout" src="https://github.com/user-attachments/assets/c7d6436f-926f-4e3e-8f55-151299118217" />
+<img width="800" alt="PCB layout" src="PCB/artwork/ebeep-assembled-3d.png" />
 
 ---
 
@@ -93,7 +93,7 @@ I used the printer default settings, with tree supports. I have a multi-nozzle p
 
 
 ### Electrical Diagram
-<img width="2400" height="2400" alt="Ebeep wiring diagram" src="https://github.com/user-attachments/assets/5c826736-3398-4f3e-a769-e0afdf25947a" />
+<img width="900" alt="Ebeep wiring diagram" src="PCB/artwork/ebeep-schematic-light.png" />
 
 ### Building Instructions
 1. 3D print the files from the `CAD/STL` folder

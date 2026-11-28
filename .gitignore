@@ -5,3 +5,9 @@
 .vscode/ipch
 include/secret.h
 
+# KiCad local files and temporary PCB reviews
+/.ebeep-pcb-review-*/
+/PCB/.history/
+/PCB/*-backups/
+/PCB/*.kicad_prl
+/PCB/~*.lck
